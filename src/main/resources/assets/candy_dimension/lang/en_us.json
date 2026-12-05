@@ -13,5 +13,9 @@
   "item.candy_dimension.sugar_ingot": "Sugar Ingot",
   "item.candy_dimension.strawberry": "Strawberry",
   "item.candy_dimension.chocolate_bar": "Chocolate Bar",
+  "item.candy_dimension.candy_helmet": "Candy Helmet",
+  "item.candy_dimension.candy_chestplate": "Candy Chestplate",
+  "item.candy_dimension.candy_leggings": "Candy Leggings",
+  "item.candy_dimension.candy_boots": "Candy Boots",
   "itemGroup.candy_dimension": "Candy Dimension"
 }

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "candy_dimension:sugar_ingot"
+        }
+      ],
+      "bonus_rolls": 0
+    }
+  ]
+}

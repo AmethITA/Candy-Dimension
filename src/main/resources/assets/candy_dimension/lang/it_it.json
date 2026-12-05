@@ -13,5 +13,9 @@
   "item.candy_dimension.sugar_ingot": "Lingotto di Zucchero",
   "item.candy_dimension.strawberry": "Fragola",
   "item.candy_dimension.chocolate_bar": "Tavoletta di Cioccolato",
+  "item.candy_dimension.candy_helmet": "Elmo Candy",
+  "item.candy_dimension.candy_chestplate": "Corazza Candy",
+  "item.candy_dimension.candy_leggings": "Gambali Candy",
+  "item.candy_dimension.candy_boots": "Stivali Candy",
   "itemGroup.candy_dimension": "Candy Dimension"
 }

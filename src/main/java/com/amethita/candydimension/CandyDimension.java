@@ -1,5 +1,6 @@
 package com.amethita.candydimension;
 
+import com.amethita.candydimension.registry.ModArmorMaterials;
 import com.amethita.candydimension.registry.ModBlocks;
 import com.amethita.candydimension.registry.ModCreativeTabs;
 import com.amethita.candydimension.registry.ModItems;
@@ -15,6 +16,7 @@ public final class CandyDimension {
 
     public CandyDimension(IEventBus modEventBus) {
         ModBlocks.BLOCKS.register(modEventBus);
+        ModArmorMaterials.ARMOR_MATERIALS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
         ModCreativeTabs.CREATIVE_MODE_TABS.register(modEventBus);
         LOGGER.info("Candy Dimension is loading!");

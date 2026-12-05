@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "candy_dimension:sugar_ingot"
+    }
+  },
+  "result": {
+    "id": "candy_dimension:candy_chestplate"
+  }
+}
