@@ -1,7 +1,1 @@
-{
-  "variants": {
-    "": {
-      "model": "candy_dimension:block/candy_bricks"
-    }
-  }
-}
+{"variants":{"":{"model":"candy_dimension:block/candy_bricks"}}}

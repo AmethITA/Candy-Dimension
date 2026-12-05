@@ -3,8 +3,15 @@
   "block.candy_dimension.candy_dirt": "Terra Zuccherata",
   "block.candy_dimension.strawberry_block": "Blocco Fragola",
   "block.candy_dimension.candy_bricks": "Mattoni di Caramella",
+  "block.candy_dimension.sugar_ore": "Minerale di Zucchero",
+  "block.candy_dimension.sweet_crystal_block": "Blocco di Cristallo Dolce",
+  "block.candy_dimension.chocolate_block": "Blocco di Cioccolato",
+  "block.candy_dimension.jelly_block": "Blocco di Gelatina",
   "item.candy_dimension.lollipop": "Lecca-lecca",
   "item.candy_dimension.gummy_candy": "Caramella Gommosa",
   "item.candy_dimension.sweet_crystal": "Cristallo Dolce",
+  "item.candy_dimension.sugar_ingot": "Lingotto di Zucchero",
+  "item.candy_dimension.strawberry": "Fragola",
+  "item.candy_dimension.chocolate_bar": "Tavoletta di Cioccolato",
   "itemGroup.candy_dimension": "Candy Dimension"
 }

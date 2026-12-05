@@ -3,8 +3,15 @@
   "block.candy_dimension.candy_dirt": "Candy Dirt",
   "block.candy_dimension.strawberry_block": "Strawberry Block",
   "block.candy_dimension.candy_bricks": "Candy Bricks",
+  "block.candy_dimension.sugar_ore": "Sugar Ore",
+  "block.candy_dimension.sweet_crystal_block": "Sweet Crystal Block",
+  "block.candy_dimension.chocolate_block": "Chocolate Block",
+  "block.candy_dimension.jelly_block": "Jelly Block",
   "item.candy_dimension.lollipop": "Lollipop",
   "item.candy_dimension.gummy_candy": "Gummy Candy",
   "item.candy_dimension.sweet_crystal": "Sweet Crystal",
+  "item.candy_dimension.sugar_ingot": "Sugar Ingot",
+  "item.candy_dimension.strawberry": "Strawberry",
+  "item.candy_dimension.chocolate_bar": "Chocolate Bar",
   "itemGroup.candy_dimension": "Candy Dimension"
 }
